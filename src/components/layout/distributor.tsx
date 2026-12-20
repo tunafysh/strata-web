@@ -21,14 +21,14 @@ const platforms = [
     title: "Install Strata for Linux/macOS",
     desc: "Quick installation using the shell installer.",
     label: "Linux / macOS",
-    command: "curl -fsSL <installer-url> | sh",
+    command: "curl -fsSL https://strata.tunafysh.dev/install | sh",
   },
   {
     id: "windows",
     title: "Install Strata for Windows",
     desc: "Install directly through PowerShell.",
     label: "Windows",
-    command: "irm <installer-url> | iex",
+    command: "irm https://strata.tunafysh.dev/install | iex",
   },
   {
     id: "cargo",
