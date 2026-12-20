@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512">
+
+  <defs>
+    <radialGradient id="strata-gradient"
+                    gradientUnits="userSpaceOnUse"
+                    cx="512" cy="0" r="570">
+      <stop offset="0%" stop-color="#FF625F"/>
+      <stop offset="45%" stop-color="#F45F70"/>
+      <stop offset="100%" stop-color="#B83255"/>
+    </radialGradient>
+  </defs>
+
+  <g fill="url(#strata-gradient)">
+    <rect x="120" y="112" width="304" height="32" rx="16"/>
+    <rect x="152" y="176" width="304" height="32" rx="16"/>
+    <rect x="120" y="240" width="304" height="32" rx="16"/>
+    <rect x="56" y="304" width="304" height="32" rx="16"/>
+    <rect x="120" y="368" width="304" height="32" rx="16"/>
+  </g>
+</svg>
