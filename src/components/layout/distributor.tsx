@@ -35,7 +35,7 @@ const platforms = [
     title: "Install Strata manually",
     desc: "Recommended for bleeding-edge installations, choose this if you want the latest Strata and have a ton of patience and time to waste.",
     label: "Cargo",
-    command: "cargo install strata",
+    command: "cargo install --git https://github.com/tunafysh/strata strata-cli",
   },
 ] as const;
 
